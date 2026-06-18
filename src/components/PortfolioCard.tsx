@@ -8,7 +8,7 @@ export function PortfolioCard({ project }: { project: PortfolioProject }) {
   return (
     <Link
       href={`/portfolio/${project.slug}`}
-      className="group relative flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-card dark:border-neutral-800 dark:bg-neutral-900"
+      className="group relative flex flex-col overflow-hidden rounded-3xl glass transition-all duration-300 hover:-translate-y-1 hover:shadow-card"
     >
       <div className="relative aspect-video overflow-hidden bg-neutral-100 dark:bg-neutral-800">
         <Image

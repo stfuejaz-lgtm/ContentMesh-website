@@ -6,7 +6,7 @@ import { portfolio } from "@/content/portfolio";
 export function PortfolioSection() {
   const featured = portfolio.slice(0, 3);
   return (
-    <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+    <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
       <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
         <SectionHeading
           align="left"

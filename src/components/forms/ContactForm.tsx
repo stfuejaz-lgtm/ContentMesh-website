@@ -72,7 +72,7 @@ export function ContactForm() {
           <select
             name="service"
             defaultValue=""
-            className="h-12 w-full rounded-xl border border-neutral-300 bg-white px-4 text-sm text-neutral-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white"
+            className="h-12 w-full rounded-xl border border-white/50 bg-white/70 backdrop-blur-sm px-4 text-sm text-neutral-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-white/10 dark:bg-white/[0.06] dark:text-white"
           >
             <option value="" disabled>
               Select a service
@@ -112,7 +112,7 @@ export function ContactForm() {
           rows={4}
           required
           placeholder="What are you looking to create, and what's your timeline?"
-          className="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white"
+          className="w-full rounded-xl border border-white/50 bg-white/70 backdrop-blur-sm px-4 py-3 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-white/10 dark:bg-white/[0.06] dark:text-white"
         />
       </div>
 
@@ -174,7 +174,7 @@ function Field({
         type={type}
         required={required}
         placeholder={placeholder}
-        className="h-12 w-full rounded-xl border border-neutral-300 bg-white px-4 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-neutral-700 dark:bg-neutral-900 dark:text-white"
+        className="h-12 w-full rounded-xl border border-white/50 bg-white/70 backdrop-blur-sm px-4 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 dark:border-white/10 dark:bg-white/[0.06] dark:text-white"
       />
     </div>
   );

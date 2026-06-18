@@ -4,7 +4,7 @@ import { testimonials } from "@/content/testimonials";
 
 export function TestimonialsSection() {
   return (
-    <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+    <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
       <SectionHeading
         eyebrow="Testimonials"
         title="What our clients say"
@@ -14,7 +14,7 @@ export function TestimonialsSection() {
         {testimonials.map((t) => (
           <figure
             key={`${t.author}-${t.company}`}
-            className="break-inside-avoid rounded-3xl border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900"
+            className="break-inside-avoid rounded-3xl glass p-7"
           >
             <div className="flex gap-0.5">
               {Array.from({ length: t.rating }).map((_, i) => (

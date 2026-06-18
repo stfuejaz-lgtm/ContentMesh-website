@@ -78,7 +78,7 @@ export default async function CaseStudyPage({ params }: Props) {
       </section>
 
       {/* Metrics bar */}
-      <section className="border-b border-neutral-200 bg-neutral-900 py-10 text-white dark:border-neutral-800">
+      <section className="border-y border-white/10 bg-neutral-950/50 py-10 text-white backdrop-blur-2xl backdrop-saturate-150">
         <div className="container grid grid-cols-2 gap-6 sm:grid-cols-4">
           {study.metrics.map((m) => (
             <div key={m.label} className="text-center">
@@ -126,7 +126,7 @@ export default async function CaseStudyPage({ params }: Props) {
 
       {/* Testimonial */}
       <Section>
-        <figure className="mx-auto max-w-3xl rounded-[2rem] border border-neutral-200 bg-neutral-50 p-8 dark:border-neutral-800 dark:bg-neutral-900 sm:p-12">
+        <figure className="mx-auto max-w-3xl rounded-[2rem] glass-strong p-8 sm:p-12">
           <Quote className="h-10 w-10 text-brand-500" />
           <blockquote className="mt-6 font-display text-xl font-medium leading-relaxed text-neutral-900 dark:text-white sm:text-2xl">
             “{study.testimonial.quote}”

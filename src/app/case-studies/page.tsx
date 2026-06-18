@@ -45,7 +45,7 @@ export default function CaseStudiesPage() {
             <Link
               key={study.slug}
               href={`/case-studies/${study.slug}`}
-              className="group grid overflow-hidden rounded-[2rem] border border-neutral-200 bg-white transition-all duration-300 hover:shadow-card dark:border-neutral-800 dark:bg-neutral-900 lg:grid-cols-2"
+              className="group grid overflow-hidden rounded-[2rem] glass transition-all duration-300 hover:shadow-card lg:grid-cols-2"
             >
               <div
                 className={`relative aspect-[16/10] overflow-hidden lg:aspect-auto ${

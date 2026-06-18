@@ -15,11 +15,11 @@
   }
 
   body {
-    @apply bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+    @apply bg-neutral-50 text-neutral-900 antialiased dark:bg-[#05060c] dark:text-neutral-100;
   }
 
   ::selection {
-    @apply bg-brand-500/25;
+    @apply bg-accent-500/30;
   }
 
   /* Smooth scroll offset so anchored sections clear the sticky header */
@@ -34,6 +34,25 @@
   }
   .h-13 {
     height: 3.25rem;
+  }
+}
+
+/* iOS-style glassmorphism surfaces */
+@layer components {
+  .glass {
+    @apply border border-white/40 bg-white/55 shadow-glass-light backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-white/[0.06] dark:shadow-glass;
+  }
+  .glass-card {
+    @apply border border-white/40 bg-white/55 shadow-glass-light backdrop-blur-xl backdrop-saturate-150 transition-all duration-300 dark:border-white/10 dark:bg-white/[0.06] dark:shadow-glass;
+  }
+  .glass-strong {
+    @apply border border-white/50 bg-white/75 shadow-glass-light backdrop-blur-2xl backdrop-saturate-150 dark:border-white/[0.14] dark:bg-white/[0.09] dark:shadow-glass;
+  }
+  .glass-nav {
+    @apply border-white/40 bg-white/65 backdrop-blur-2xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#05060c]/60;
+  }
+  .glass-dark {
+    @apply border border-white/10 bg-white/[0.05] shadow-glass backdrop-blur-xl backdrop-saturate-150;
   }
 }
 

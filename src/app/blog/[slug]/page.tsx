@@ -116,7 +116,7 @@ export default async function BlogPostPage({ params }: Props) {
               ))}
             </div>
 
-            <div className="mt-12 rounded-3xl border border-neutral-200 bg-neutral-50 p-8 dark:border-neutral-800 dark:bg-neutral-900">
+            <div className="mt-12 rounded-3xl glass-strong p-8">
               <h2 className="font-display text-xl font-bold text-neutral-900 dark:text-white">
                 Subscribe for more
               </h2>
@@ -131,7 +131,7 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       </article>
 
-      <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+      <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
         <SectionHeading eyebrow="Keep reading" title="Related articles" />
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {related.map((p) => (

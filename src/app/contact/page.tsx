@@ -50,7 +50,7 @@ export default function ContactPage() {
           <div className="grid gap-12 lg:grid-cols-12">
             {/* Form */}
             <div className="lg:col-span-7">
-              <div className="rounded-[2rem] border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900 sm:p-10">
+              <div className="rounded-[2rem] glass p-7 sm:p-10">
                 <h2 className="font-display text-2xl font-bold text-neutral-900 dark:text-white">
                   Start your project
                 </h2>
@@ -88,7 +88,7 @@ export default function ContactPage() {
                 </ul>
               </div>
 
-              <div className="rounded-[2rem] border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900">
+              <div className="rounded-[2rem] glass p-7">
                 <h3 className="font-display text-lg font-bold text-neutral-900 dark:text-white">
                   Other ways to reach us
                 </h3>

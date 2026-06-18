@@ -17,7 +17,7 @@ export function CaseStudiesSection() {
           <Link
             key={study.slug}
             href={`/case-studies/${study.slug}`}
-            className="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-card dark:border-neutral-800 dark:bg-neutral-900"
+            className="group flex flex-col overflow-hidden rounded-3xl glass transition-all duration-300 hover:-translate-y-1 hover:shadow-card"
           >
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image

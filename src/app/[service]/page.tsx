@@ -102,7 +102,7 @@ export default async function ServicePage({ params }: Props) {
           {service.benefits.map((benefit) => (
             <div
               key={benefit.title}
-              className="rounded-3xl border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900"
+              className="rounded-3xl glass p-7"
             >
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent-500/15 text-accent-600 dark:text-accent-400">
                 <Check className="h-5 w-5" />
@@ -119,7 +119,7 @@ export default async function ServicePage({ params }: Props) {
       </Section>
 
       {/* Process */}
-      <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+      <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
         <SectionHeading
           eyebrow="Process"
           title="How we work"
@@ -129,7 +129,7 @@ export default async function ServicePage({ params }: Props) {
           {service.process.map((step, i) => (
             <div
               key={step.title}
-              className="flex gap-5 rounded-3xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-neutral-900"
+              className="flex gap-5 rounded-3xl glass p-6"
             >
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-600 font-display text-lg font-bold text-white">
                 {i + 1}
@@ -169,7 +169,7 @@ export default async function ServicePage({ params }: Props) {
             {service.deliverables.map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 rounded-2xl border border-neutral-200 bg-white p-4 text-sm font-medium text-neutral-800 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-200"
+                className="flex items-start gap-3 rounded-2xl glass p-4 text-sm font-medium text-neutral-800 dark:text-neutral-200"
               >
                 <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" />
                 {item}
@@ -181,7 +181,7 @@ export default async function ServicePage({ params }: Props) {
 
       {/* Portfolio examples */}
       {portfolioProjects.length > 0 && (
-        <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+        <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
           <SectionHeading
             eyebrow="Portfolio"
             title="Examples of our work"
@@ -208,7 +208,7 @@ export default async function ServicePage({ params }: Props) {
       </Section>
 
       {/* Related services */}
-      <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+      <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
         <SectionHeading eyebrow="Explore" title="Other services" />
         <div className="mt-12 grid gap-5 sm:grid-cols-3">
           {otherServices.map((s) => {
@@ -217,7 +217,7 @@ export default async function ServicePage({ params }: Props) {
               <Link
                 key={s.slug}
                 href={`/${s.slug}`}
-                className="group flex items-center gap-4 rounded-2xl border border-neutral-200 bg-white p-5 transition-colors hover:border-brand-300 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-brand-700"
+                className="group flex items-center gap-4 rounded-2xl glass p-5 transition-colors hover:border-brand-300 dark:hover:border-brand-700"
               >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
                   <SIcon className="h-5 w-5" />

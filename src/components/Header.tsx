@@ -33,7 +33,7 @@ export function Header() {
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
         scrolled
-          ? "border-b border-neutral-200/70 bg-white/80 backdrop-blur-xl dark:border-neutral-800/70 dark:bg-neutral-950/80"
+          ? "border-b glass-nav"
           : "border-b border-transparent bg-transparent"
       )}
     >
@@ -51,7 +51,7 @@ export function Header() {
             </button>
             {servicesOpen && (
               <div className="absolute left-0 top-full w-80 pt-2">
-                <div className="rounded-2xl border border-neutral-200 bg-white p-2 shadow-card dark:border-neutral-800 dark:bg-neutral-900">
+                <div className="rounded-2xl glass p-2 shadow-card">
                   {serviceNav.map((item) => (
                     <Link
                       key={item.href}
@@ -96,7 +96,7 @@ export function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="fixed inset-x-0 top-16 z-40 h-[calc(100vh-4rem)] overflow-y-auto border-t border-neutral-200 bg-white px-5 py-6 dark:border-neutral-800 dark:bg-neutral-950 lg:hidden">
+        <div className="fixed inset-x-0 top-16 z-40 h-[calc(100vh-4rem)] overflow-y-auto border-t border-white/40 bg-neutral-50/80 px-5 py-6 backdrop-blur-2xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#05060c]/85 lg:hidden">
           <p className="px-2 text-xs font-semibold uppercase tracking-widest text-neutral-400">
             Services
           </p>

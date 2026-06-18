@@ -6,7 +6,7 @@ import { Youtube, Linkedin, Instagram } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="border-t border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950">
+    <footer className="border-t border-white/40 bg-white/30 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.02]">
       <div className="container py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">

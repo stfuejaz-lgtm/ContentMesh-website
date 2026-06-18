@@ -54,7 +54,7 @@ export function WhyAISection() {
           return (
             <div
               key={reason.title}
-              className="rounded-3xl border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900"
+              className="rounded-3xl glass p-7"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white">
                 <Icon className="h-5 w-5" />

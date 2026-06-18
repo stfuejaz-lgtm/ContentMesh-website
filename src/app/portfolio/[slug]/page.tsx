@@ -93,7 +93,7 @@ export default async function PortfolioDetailPage({ params }: Props) {
               return (
                 <div
                   key={field.label}
-                  className="rounded-3xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-neutral-900"
+                  className="rounded-3xl glass p-6"
                 >
                   <div className="flex items-center gap-2 text-brand-600 dark:text-brand-400">
                     <FIcon className="h-5 w-5" />
@@ -111,7 +111,7 @@ export default async function PortfolioDetailPage({ params }: Props) {
         </div>
       </section>
 
-      <Section className="bg-neutral-50/50 dark:bg-neutral-900/30">
+      <Section className="bg-white/40 backdrop-blur-2xl dark:bg-white/[0.02]">
         <SectionHeading eyebrow="More work" title="Related projects" />
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {related.map((p) => (

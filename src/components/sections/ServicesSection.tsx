@@ -18,7 +18,7 @@ export function ServicesSection() {
             <Link
               key={service.slug}
               href={`/${service.slug}`}
-              className="group relative flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-card dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-brand-700"
+              className="group relative flex flex-col overflow-hidden rounded-3xl glass p-7 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-card dark:hover:border-brand-700"
             >
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-500/10 text-brand-600 transition-colors group-hover:bg-brand-500 group-hover:text-white dark:text-brand-400">
                 <Icon className="h-6 w-6" />

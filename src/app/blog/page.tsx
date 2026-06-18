@@ -58,7 +58,7 @@ export default function BlogPage() {
 
       <section className="pb-24">
         <div className="container">
-          <div className="rounded-[2rem] border border-neutral-200 bg-neutral-50 p-8 text-center dark:border-neutral-800 dark:bg-neutral-900 sm:p-12">
+          <div className="rounded-[2rem] glass-strong p-8 text-center sm:p-12">
             <h2 className="font-display text-2xl font-bold text-neutral-900 dark:text-white sm:text-3xl">
               Get AI video insights in your inbox
             </h2>

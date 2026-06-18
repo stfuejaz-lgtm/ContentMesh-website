@@ -19,7 +19,7 @@ export async function GET(request: Request) {
           justifyContent: "space-between",
           padding: "80px",
           background:
-            "linear-gradient(135deg, #0a0a0f 0%, #141a57 55%, #1d40f5 100%)",
+            "linear-gradient(135deg, #05060c 0%, #101a52 45%, #1347f5 72%, #cf0f1d 100%)",
           color: "white",
           fontFamily: "sans-serif",
         }}
@@ -30,7 +30,7 @@ export async function GET(request: Request) {
               width: "64px",
               height: "64px",
               borderRadius: "18px",
-              background: "linear-gradient(135deg, #3563ff, #162fe1)",
+              background: "linear-gradient(135deg, #2563ff, #cf0f1d)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",

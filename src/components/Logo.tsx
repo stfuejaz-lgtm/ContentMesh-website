@@ -9,7 +9,7 @@ export function Logo({ className }: { className?: string }) {
       className={cn("group flex items-center gap-2.5", className)}
       aria-label={`${siteConfig.name} home`}
     >
-      <span className="relative inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 shadow-glow">
+      <span className="relative inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 via-brand-600 to-accent-600 shadow-glow">
         <svg
           viewBox="0 0 24 24"
           className="h-5 w-5 text-white"
