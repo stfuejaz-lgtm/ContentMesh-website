@@ -26,7 +26,7 @@ export function StickyCTA() {
           : "pointer-events-none translate-y-full opacity-0"
       )}
     >
-      <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 border-t border-white/15 bg-neutral-950/70 px-5 py-4 backdrop-blur-2xl backdrop-saturate-150 sm:rounded-2xl sm:border sm:shadow-glow">
+      <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 border-t border-white/15 bg-accent-900/85 px-5 py-4 backdrop-blur-2xl backdrop-saturate-150 sm:rounded-2xl sm:border sm:shadow-glow">
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold text-white">
             Ready to produce video at the speed of AI?

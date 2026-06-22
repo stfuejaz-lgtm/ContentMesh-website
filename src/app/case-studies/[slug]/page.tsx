@@ -78,7 +78,7 @@ export default async function CaseStudyPage({ params }: Props) {
       </section>
 
       {/* Metrics bar */}
-      <section className="border-y border-white/10 bg-neutral-950/50 py-10 text-white backdrop-blur-2xl backdrop-saturate-150">
+      <section className="border-y border-white/10 bg-gradient-to-br from-accent-800 via-accent-900 to-accent-950 py-10 text-white">
         <div className="container grid grid-cols-2 gap-6 sm:grid-cols-4">
           {study.metrics.map((m) => (
             <div key={m.label} className="text-center">

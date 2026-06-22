@@ -32,7 +32,7 @@ export function WorkflowSection() {
   return (
     <Section
       id="workflow"
-      className="border-y border-white/10 bg-neutral-950/50 text-white backdrop-blur-2xl backdrop-saturate-150"
+      className="border-y border-white/10 bg-gradient-to-br from-accent-800 via-accent-900 to-accent-950 text-white"
     >
       <SectionHeading
         eyebrow="Workflow"

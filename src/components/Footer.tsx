@@ -10,7 +10,7 @@ export function Footer() {
       <div className="container py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo />
+            <Logo tagline />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
               {siteConfig.tagline}. We create documentaries, commercials,
               YouTube videos, explainers and social content with advanced AI

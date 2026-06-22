@@ -15,11 +15,11 @@
   }
 
   body {
-    @apply bg-neutral-50 text-neutral-900 antialiased dark:bg-[#05060c] dark:text-neutral-100;
+    @apply bg-cream-50 text-neutral-900 antialiased dark:bg-[#0c1322] dark:text-neutral-100;
   }
 
   ::selection {
-    @apply bg-accent-500/30;
+    @apply bg-brand-500/25;
   }
 
   /* Smooth scroll offset so anchored sections clear the sticky header */
